@@ -1,2 +1,2 @@
 # 1-prueba.
-es una prueba de repositorio.
+- Es una prueba de repositorio.
